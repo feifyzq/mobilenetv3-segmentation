@@ -1,0 +1,241 @@
+wandb_version: 1
+
+_wandb:
+  desc: null
+  value:
+    python_version: 3.9.19
+    cli_version: 0.16.6
+    framework: lightning
+    is_jupyter_run: true
+    is_kaggle_kernel: false
+    start_time: 1714613590.0
+    t:
+      1:
+      - 1
+      - 5
+      - 9
+      - 41
+      - 48
+      - 49
+      - 53
+      - 55
+      - 63
+      - 74
+      - 80
+      - 103
+      2:
+      - 1
+      - 5
+      - 9
+      - 41
+      - 48
+      - 49
+      - 53
+      - 55
+      - 63
+      - 74
+      - 80
+      - 103
+      3:
+      - 7
+      - 13
+      - 23
+      4: 3.9.19
+      5: 0.16.6
+      8:
+      - 1
+      - 3
+      - 5
+      13: windows-amd64
+    m:
+    - 1: trainer/global_step
+      6:
+      - 3
+    - 1: train_loss
+      5: 1
+      6:
+      - 1
+    - 1: epoch
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_0
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_1
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_2
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_3
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_4
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_5
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_6
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_7
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_8
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_9
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_10
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_11
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_12
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_13
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_14
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_15
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_16
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_17
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_18
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_19
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_20
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_21
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_22
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_23
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_24
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_25
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_26
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_27
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_28
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_29
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_30
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_31
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_32
+      5: 1
+      6:
+      - 1
+    - 1: val_IoU_33
+      5: 1
+      6:
+      - 1
+    - 1: val_Jaccard_micro
+      5: 1
+      6:
+      - 1
+    - 1: val_F1_micro
+      5: 1
+      6:
+      - 1
+    - 1: val_Dice
+      5: 1
+      6:
+      - 1
+    - 1: val_loss
+      5: 1
+      6:
+      - 1
+    - 1: Validation Callback Predicted Images._type
+      5: 1
+      6:
+      - 1
+    - 1: Validation Callback Predicted Images.sha256
+      5: 1
+      6:
+      - 1
+    - 1: Validation Callback Predicted Images.size
+      5: 1
+      6:
+      - 1
+    - 1: Validation Callback Predicted Images.path
+      5: 1
+      6:
+      - 1
+    - 1: Validation Callback Predicted Images.format
+      5: 1
+      6:
+      - 1
+    - 1: Validation Callback Predicted Images.width
+      5: 1
+      6:
+      - 1
+    - 1: Validation Callback Predicted Images.height
+      5: 1
+      6:
+      - 1
